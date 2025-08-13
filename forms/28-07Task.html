@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <center>
+    <img src="./top.png" alt="">
+  </center>
+  <form action="./submit.html" method="get" autocomplete="off">
+    <fieldset>
+      <legend>
+        <p style="background-color: blue;">Applicant Details</p>
+      </legend>
+      <table cellspacing="50">
+        <tr>
+          <td>
+            <label for="first">Name: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="text" name="Name" id="first" autofocus required>
+          </td>
+          <td>
+          <label for="father">Father's/Guardian's Name: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="text" name="Name" id="father" autofocus required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="DOB">DOB: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="date" name="DOB" id="DOB" autofocus required>
+          </td>
+          <td>
+            <label for="male">Gender: <span style ="color: red;"><sup>*</sup></span></label>
+             <label for="male">Male:</label>
+            <input type="radio" name="gender" id="male" value="male"autofocus required>
+            <label for="male">Female: </label>
+            <input type="radio" name="gender" id="male" value="male"autofocus required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="age">Age As on : <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="text" id="years" name="years"  min="0" reqired> Year(s)
+            <input type="text" id="months" name="months"  min="0" max="11" required> Month(s)
+            <input type="text" id="days" name="days"  min="0" max="30" required> Day(s)
+            <br>
+          </td>
+          <td>
+            <label for="adhar">Aadhar No: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="text" name="adhar" id="adhar" maxlength="12" autofocus required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="whatsapp">WhatsApp: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="text" name="whatsapp" id="whatsapp" maxlength="10" required>
+          </td>
+          <td>
+            <label for="mail">E-mail Id: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="text" name="mail" id="mail" autofocus required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="photo">Photo: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="file" name="photo" id="photo" autofocus required>
+          </td>
+          <td>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+    <fieldset>
+      <legend>
+        <p style="background-color: blue;">Residential Address Details</p>
+      </legend>
+      <table cellspacing="50">
+        <tr>
+          <td>
+            <label for="comments">Comments: <span style ="color: red;"><sup>*</sup></span></label><br>
+            <textarea>
+            </textarea>
+            <br>
+            <input type="number" maxlength="20" Maximum character=20>
+           
+          </td>
+          <td >
+           <label for="district">District: <span style ="color: red;"><sup>*</sup></span></label>
+           <select name="district" id="district" required>
+           <option value="">--Choose--</option>
+           <option value="Hyderabad">Hyderabad</option>
+           <option value="Andhra Pradesh">Andhra Pradesh</option>
+           </select><br>
+      
+          </td>
+        </tr>
+        <tr>
+          <td>
+          <label for="mandal">Mandal: <span style ="color: red;"><sup>*</sup></span></label>
+           <select name="mandal" id="mandal" required>
+           <option value="">--Choose--</option>
+           <option value="Hyderabad">Hyderabad</option>
+           <option value="Andhra Pradesh">Andhra Pradesh</option>
+           </select><br>
+          </td>
+          <td>
+            <label for="village">Village: <span style ="color: red;"><sup>*</sup></span></label>
+           <select name="village" id="village" required>
+           <option value="">--Choose--</option>
+           <option value="Hyderabad">Hyderabad</option>
+           <option value="Andhra Pradesh">Andhra Pradesh</option>
+           </select><br>
+          </td>
+        </tr>
+        <tr>
+          <td>
+          <label for="pincode">Pincode: <span style ="color: red;"><sup>*</sup></span></label>
+            <input type="text" name="pincode" id="pincode" autofocus required>
+          </td>
+          <td></td>
+        </tr>
+      </table>
+    </fieldset>
+    <fieldset>
+      <legend>
+        <p style="background-color: blue;">PassType Details</p>
+      </legend>
+      <label for="city">City: <span style ="color: red;"><sup>*</sup></span></label>
+           <select name="city" id="city" required>
+           <option value="">--Choose--</option>
+           <option value="Hyderabad">Hyderabad</option>
+           <option value="Andhra Pradesh">Andhra Pradesh</option>
+           </select><br>
+      <form>
+  <label for="passtype">Select Pass Type:</label><br>
+  <select name="passtype" id="passtype" required>
+    <option value="">--Choose Pass Type--</option>
+    <option value="metro">Metro Service Pass</option>
+    <option value="student">Student Pass</option>
+    <option value="general">General Pass</option>
+    <option value="senior">Senior Citizen Pass</option>
+    <option value="monthly">Monthly Travel Pass</option>
+  </select><br><br>
+      </fieldset>
+      <fieldset>
+        <legend>
+          <p style="background-color: blue;">Modeofpayment & PassCollection</p>
+        </legend>
+        <label for="PaymentMode">PaymentMode: <span style ="color: red;"><sup>*</sup></span></label>
+           <select name="PaymentMode" id="PaymentMode" required>
+           <option value="">payment</option>
+           <option value="PaymentAtCounter">PaymentAtCounter</option>
+           </select><br>
+           <label for="Pass DeliveryMode">Pass DeliveryMode: <span style ="color: red;"><sup>*</sup></span></label>
+           <select name="Select Pass DeliveryMode" id="Pass DeliveryMode" required>
+           <option value="">Select</option>
+           <option value="PaymentAtCounter">AtCounter</option>
+           </select><br>
+           <label for="center">Select Collection Center:</label><br>
+  <select name="center" id="center" required>
+    <option value="">--Choose Center--</option>
+
+    <optgroup label="Hyderabad">
+      <option value="ameerpet">Ameerpet</option>
+      <option value="lb_nagar">LB Nagar</option>
+      <option value="miyapur">Miyapur</option>
+      <option value="kukatpally">Kukatpally</option>
+      <option value="secunderabad">Secunderabad</option>
+    </optgroup>
+
+    <optgroup label="Andhra Pradesh">
+      <option value="vijayawada">Vijayawada</option>
+      <option value="guntur">Guntur</option>
+      <option value="vizag">Visakhapatnam</option>
+      <option value="tirupati">Tirupati</option>
+      <option value="kurnool">Kurnool</option>
+       </select><br><br>
+                
+      </fieldset>
+      <center>
+      <img src="./bottom.png" alt="">
+       </center>
+       <center>
+        <input type="text" name="text">
+       </center>
+
+      <br>
+      <center>
+      <input type="submit" value="Submit">
+      </center>
+
+      
+  </form>
+</body>
+</html>
